@@ -8,7 +8,7 @@ To write a Python program that merges two dictionaries and combines their key-va
 4. **Execute the program:** Call the `merge()` function and print the merged dictionary.
 
 ### 🧾 Program
-```python
+~~~python
 def merge(d1, d2):
     merged_dict = d1 | d2
     return merged_dict
